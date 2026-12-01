@@ -9,6 +9,7 @@ output/dashboard_data.json 과 index.html 을 갱신한다.
 검증에 실패하면 index.html은 수정하지 않는다.
 """
 
+import calendar
 import json
 import os
 import shutil
@@ -217,6 +218,11 @@ def main():
     for no, d in branch_data.items():
         day = d.get("last_transaction_day")
         if not day:
+            continue
+        year, month = int(period_label[:4]), int(period_label[5:7])
+        if day > calendar.monthrange(year, month)[1]:
+            print(f"WARNING: {BRANCHES[no]}점 거래일 {day}일은 {period_label}월에 없는 날짜입니다. "
+                  "날짜 입력 오류로 보여 기준일 계산에서 제외했습니다. (금액은 그대로 집계)")
             continue
         if period_label == today.strftime("%Y-%m") and day > today.day:
             print(f"WARNING: {BRANCHES[no]}점 거래일 {day}일이 오늘({today.day}일)보다 뒤입니다. "
