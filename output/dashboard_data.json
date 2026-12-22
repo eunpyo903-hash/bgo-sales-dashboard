@@ -1,25 +1,25 @@
 {
   "period": "2026-12",
-  "reference_date": "2026-12-20",
-  "generated_at": "2026-12-21 15:54",
+  "reference_date": "2026-12-21",
+  "generated_at": "2026-12-22 12:55",
   "company": {
     "target_total": 456000000,
-    "actual_total": 209683700,
-    "rate_total": 46.0,
+    "actual_total": 232052500,
+    "rate_total": 50.9,
     "target_fc": 178000000.0,
-    "actual_fc": 84343100,
-    "rate_fc": 47.4,
+    "actual_fc": 93377900,
+    "rate_fc": 52.5,
     "target_pt": 278000000.0,
-    "actual_pt": 125340600,
-    "rate_pt": 45.1,
-    "fc_new_count": 103,
-    "fc_new_sales": 24974100,
-    "fc_renew_count": 138,
-    "fc_renew_sales": 53127900,
-    "pt_new_count": 45,
-    "pt_new_sales": 33291900,
-    "pt_renew_count": 59,
-    "pt_renew_sales": 93792700
+    "actual_pt": 138674600,
+    "rate_pt": 49.9,
+    "fc_new_count": 112,
+    "fc_new_sales": 26894900,
+    "fc_renew_count": 157,
+    "fc_renew_sales": 59714900,
+    "pt_new_count": 51,
+    "pt_new_sales": 36101900,
+    "pt_renew_count": 65,
+    "pt_renew_sales": 104316700
   },
   "branches": [
     {
@@ -28,20 +28,20 @@
       "target_fc": 28000000,
       "target_pt": 40000000,
       "target_total": 68000000,
-      "actual_fc": 16781500,
-      "actual_pt": 13743000,
-      "actual_total": 30524500,
-      "rate_fc": 59.9,
-      "rate_pt": 34.4,
-      "rate_total": 44.9,
-      "fc_new_count": 21,
-      "fc_new_sales": 4470000,
-      "fc_renew_count": 27,
-      "fc_renew_sales": 11412000,
+      "actual_fc": 17804500,
+      "actual_pt": 16743000,
+      "actual_total": 34547500,
+      "rate_fc": 63.6,
+      "rate_pt": 41.9,
+      "rate_total": 50.8,
+      "fc_new_count": 22,
+      "fc_new_sales": 4734000,
+      "fc_renew_count": 29,
+      "fc_renew_sales": 12039000,
       "pt_new_count": 2,
       "pt_new_sales": 2640000,
-      "pt_renew_count": 8,
-      "pt_renew_sales": 12027000
+      "pt_renew_count": 9,
+      "pt_renew_sales": 15027000
     },
     {
       "branch_no": 2,
@@ -49,20 +49,20 @@
       "target_fc": 42000000,
       "target_pt": 73000000,
       "target_total": 115000000,
-      "actual_fc": 17274500,
-      "actual_pt": 24492800,
-      "actual_total": 41767300,
-      "rate_fc": 41.1,
-      "rate_pt": 33.6,
-      "rate_total": 36.3,
-      "fc_new_count": 20,
-      "fc_new_sales": 4620000,
-      "fc_renew_count": 35,
-      "fc_renew_sales": 10739000,
-      "pt_new_count": 16,
-      "pt_new_sales": 5935000,
-      "pt_renew_count": 16,
-      "pt_renew_sales": 19377800
+      "actual_fc": 20003500,
+      "actual_pt": 28006800,
+      "actual_total": 48010300,
+      "rate_fc": 47.6,
+      "rate_pt": 38.4,
+      "rate_total": 41.7,
+      "fc_new_count": 22,
+      "fc_new_sales": 4904000,
+      "fc_renew_count": 40,
+      "fc_renew_sales": 12998000,
+      "pt_new_count": 18,
+      "pt_new_sales": 6215000,
+      "pt_renew_count": 18,
+      "pt_renew_sales": 22611800
     },
     {
       "branch_no": 3,
@@ -70,20 +70,20 @@
       "target_fc": 43000000.0,
       "target_pt": 70000000.0,
       "target_total": 113000000,
-      "actual_fc": 11810000,
-      "actual_pt": 41267900,
-      "actual_total": 53077900,
-      "rate_fc": 27.5,
-      "rate_pt": 59.0,
-      "rate_total": 47.0,
-      "fc_new_count": 23,
-      "fc_new_sales": 4980600,
-      "fc_renew_count": 19,
-      "fc_renew_sales": 5697900,
-      "pt_new_count": 14,
-      "pt_new_sales": 11892900,
-      "pt_renew_count": 15,
-      "pt_renew_sales": 29375000
+      "actual_fc": 14293800,
+      "actual_pt": 43797900,
+      "actual_total": 58091700,
+      "rate_fc": 33.2,
+      "rate_pt": 62.6,
+      "rate_total": 51.4,
+      "fc_new_count": 27,
+      "fc_new_sales": 5891400,
+      "fc_renew_count": 24,
+      "fc_renew_sales": 7094900,
+      "pt_new_count": 16,
+      "pt_new_sales": 12772900,
+      "pt_renew_count": 16,
+      "pt_renew_sales": 31025000
     },
     {
       "branch_no": 4,
@@ -91,16 +91,16 @@
       "target_fc": 20000000,
       "target_pt": 30000000,
       "target_total": 50000000,
-      "actual_fc": 10048000,
+      "actual_fc": 10604000,
       "actual_pt": 11119000,
-      "actual_total": 21167000,
-      "rate_fc": 50.2,
+      "actual_total": 21723000,
+      "rate_fc": 53.0,
       "rate_pt": 37.1,
-      "rate_total": 42.3,
+      "rate_total": 43.4,
       "fc_new_count": 10,
       "fc_new_sales": 2400000,
-      "fc_renew_count": 21,
-      "fc_renew_sales": 6955000,
+      "fc_renew_count": 24,
+      "fc_renew_sales": 7511000,
       "pt_new_count": 3,
       "pt_new_sales": 2074000,
       "pt_renew_count": 6,
@@ -112,20 +112,20 @@
       "target_fc": 45000000,
       "target_pt": 65000000,
       "target_total": 110000000,
-      "actual_fc": 28429100,
-      "actual_pt": 34717900,
-      "actual_total": 63147000,
-      "rate_fc": 63.2,
-      "rate_pt": 53.4,
-      "rate_total": 57.4,
-      "fc_new_count": 29,
-      "fc_new_sales": 8503500,
-      "fc_renew_count": 36,
-      "fc_renew_sales": 18324000,
-      "pt_new_count": 10,
-      "pt_new_sales": 10750000,
-      "pt_renew_count": 14,
-      "pt_renew_sales": 23967900
+      "actual_fc": 30672100,
+      "actual_pt": 39007900,
+      "actual_total": 69680000,
+      "rate_fc": 68.2,
+      "rate_pt": 60.0,
+      "rate_total": 63.3,
+      "fc_new_count": 31,
+      "fc_new_sales": 8965500,
+      "fc_renew_count": 40,
+      "fc_renew_sales": 20072000,
+      "pt_new_count": 12,
+      "pt_new_sales": 12400000,
+      "pt_renew_count": 16,
+      "pt_renew_sales": 26607900
     }
   ],
   "branch_ranking": [
@@ -134,46 +134,46 @@
       "branch_no": 5,
       "branch_name": "장안",
       "target_total": 110000000,
-      "actual_total": 63147000,
-      "rate_total": 57.4,
-      "actual_fc": 28429100,
-      "rate_fc": 63.2,
-      "actual_pt": 34717900,
-      "rate_pt": 53.4
+      "actual_total": 69680000,
+      "rate_total": 63.3,
+      "actual_fc": 30672100,
+      "rate_fc": 68.2,
+      "actual_pt": 39007900,
+      "rate_pt": 60.0
     },
     {
       "rank": 2,
       "branch_no": 3,
       "branch_name": "대치",
       "target_total": 113000000,
-      "actual_total": 53077900,
-      "rate_total": 47.0,
-      "actual_fc": 11810000,
-      "rate_fc": 27.5,
-      "actual_pt": 41267900,
-      "rate_pt": 59.0
+      "actual_total": 58091700,
+      "rate_total": 51.4,
+      "actual_fc": 14293800,
+      "rate_fc": 33.2,
+      "actual_pt": 43797900,
+      "rate_pt": 62.6
     },
     {
       "rank": 3,
       "branch_no": 1,
       "branch_name": "역삼",
       "target_total": 68000000,
-      "actual_total": 30524500,
-      "rate_total": 44.9,
-      "actual_fc": 16781500,
-      "rate_fc": 59.9,
-      "actual_pt": 13743000,
-      "rate_pt": 34.4
+      "actual_total": 34547500,
+      "rate_total": 50.8,
+      "actual_fc": 17804500,
+      "rate_fc": 63.6,
+      "actual_pt": 16743000,
+      "rate_pt": 41.9
     },
     {
       "rank": 4,
       "branch_no": 4,
       "branch_name": "송파",
       "target_total": 50000000,
-      "actual_total": 21167000,
-      "rate_total": 42.3,
-      "actual_fc": 10048000,
-      "rate_fc": 50.2,
+      "actual_total": 21723000,
+      "rate_total": 43.4,
+      "actual_fc": 10604000,
+      "rate_fc": 53.0,
       "actual_pt": 11119000,
       "rate_pt": 37.1
     },
@@ -182,12 +182,12 @@
       "branch_no": 2,
       "branch_name": "선정릉",
       "target_total": 115000000,
-      "actual_total": 41767300,
-      "rate_total": 36.3,
-      "actual_fc": 17274500,
-      "rate_fc": 41.1,
-      "actual_pt": 24492800,
-      "rate_pt": 33.6
+      "actual_total": 48010300,
+      "rate_total": 41.7,
+      "actual_fc": 20003500,
+      "rate_fc": 47.6,
+      "actual_pt": 28006800,
+      "rate_pt": 38.4
     }
   ],
   "pt_ranking": [
@@ -196,7 +196,7 @@
       "name": "김민수",
       "branch_no": 5,
       "branch_name": "장안",
-      "sales": 10230000
+      "sales": 13860000
     },
     {
       "rank": 2,
@@ -242,59 +242,59 @@
     },
     {
       "rank": 8,
+      "name": "안도모",
+      "branch_no": 1,
+      "branch_name": "역삼",
+      "sales": 4534000
+    },
+    {
+      "rank": 9,
       "name": "한수임",
       "branch_no": 5,
       "branch_name": "장안",
       "sales": 4180000
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "name": "김준석",
+      "branch_no": 3,
+      "branch_name": "대치",
+      "sales": 3990000
+    },
+    {
+      "rank": 11,
       "name": "김민준",
       "branch_no": 3,
       "branch_name": "대치",
       "sales": 3440000
     },
     {
-      "rank": 10,
+      "rank": 12,
       "name": "한어진",
       "branch_no": 5,
       "branch_name": "장안",
       "sales": 3410000
     },
     {
-      "rank": 11,
+      "rank": 13,
       "name": "이윤석",
       "branch_no": 5,
       "branch_name": "장안",
       "sales": 2462900
     },
     {
-      "rank": 12,
-      "name": "김준석",
-      "branch_no": 3,
-      "branch_name": "대치",
-      "sales": 2340000
-    },
-    {
-      "rank": 13,
+      "rank": 14,
       "name": "오지민",
       "branch_no": 2,
       "branch_name": "선정릉",
       "sales": 1760000
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "김재현",
       "branch_no": 5,
       "branch_name": "장안",
       "sales": 1650000
-    },
-    {
-      "rank": 15,
-      "name": "안도모",
-      "branch_no": 1,
-      "branch_name": "역삼",
-      "sales": 1534000
     },
     {
       "rank": 16,
@@ -315,39 +315,39 @@
       "name": "이동욱",
       "branch_no": 2,
       "branch_name": "선정릉",
-      "sales": 1165000
+      "sales": 1365000
     },
     {
       "rank": 19,
+      "name": "송림명",
+      "branch_no": 5,
+      "branch_name": "장안",
+      "sales": 1320000
+    },
+    {
+      "rank": 20,
       "name": "안재원",
       "branch_no": 1,
       "branch_name": "역삼",
       "sales": 660000
     },
     {
-      "rank": 20,
-      "name": "송림명",
-      "branch_no": 5,
-      "branch_name": "장안",
+      "rank": 21,
+      "name": "김영인",
+      "branch_no": 2,
+      "branch_name": "선정릉",
       "sales": 660000
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "조건우",
       "branch_no": 2,
       "branch_name": "선정릉",
       "sales": 600000
     },
     {
-      "rank": 22,
-      "name": "최성욱",
-      "branch_no": 2,
-      "branch_name": "선정릉",
-      "sales": 0
-    },
-    {
       "rank": 23,
-      "name": "김영인",
+      "name": "최성욱",
       "branch_no": 2,
       "branch_name": "선정릉",
       "sales": 0
@@ -392,7 +392,7 @@
       "2026-12"
     ],
     "walkin_rule": "상세 거래 내역 비고/기타 칸에 '워크인' 표기된 PT 매출 제외",
-    "walkin_total": 13535900,
+    "walkin_total": 14415900,
     "staff": {
       "label": "PT · PT시니어",
       "prizes": [
@@ -406,14 +406,14 @@
           "branch_no": 5,
           "branch_name": "장안",
           "title": "시니어",
-          "gross_sales": 24892890,
+          "gross_sales": 28522890,
           "walkin_sales": 0,
           "monthly": {
             "2610": 7908890,
             "2611": 6754000,
-            "2612": 10230000
+            "2612": 13860000
           },
-          "sales": 24892890,
+          "sales": 28522890,
           "rank": 1,
           "prize": 1000000,
           "gap_to_prev": 0
@@ -423,17 +423,17 @@
           "branch_no": 3,
           "branch_name": "대치",
           "title": "시니어",
-          "gross_sales": 24475000,
+          "gross_sales": 26125000,
           "walkin_sales": 0,
           "monthly": {
             "2610": 12505000,
             "2611": 9630000,
-            "2612": 2340000
+            "2612": 3990000
           },
-          "sales": 24475000,
+          "sales": 26125000,
           "rank": 2,
           "prize": 500000,
-          "gap_to_prev": 417890
+          "gap_to_prev": 2397890
         },
         {
           "name": "전현아",
@@ -450,7 +450,7 @@
           "sales": 21899900,
           "rank": 3,
           "prize": 200000,
-          "gap_to_prev": 2575100
+          "gap_to_prev": 4225100
         },
         {
           "name": "전현동",
@@ -470,6 +470,40 @@
           "gap_to_prev": 1704900
         },
         {
+          "name": "안도모",
+          "branch_no": 1,
+          "branch_name": "역삼",
+          "title": "팀원",
+          "gross_sales": 17672775,
+          "walkin_sales": 0,
+          "monthly": {
+            "2610": 5040000,
+            "2611": 8098775,
+            "2612": 4534000
+          },
+          "sales": 17672775,
+          "rank": 5,
+          "prize": 0,
+          "gap_to_prev": 2522225
+        },
+        {
+          "name": "송림명",
+          "branch_no": 5,
+          "branch_name": "장안",
+          "title": "시니어",
+          "gross_sales": 16767900,
+          "walkin_sales": 0,
+          "monthly": {
+            "2610": 5181900,
+            "2611": 10266000,
+            "2612": 1320000
+          },
+          "sales": 16767900,
+          "rank": 6,
+          "prize": 0,
+          "gap_to_prev": 904875
+        },
+        {
           "name": "김영우",
           "branch_no": 5,
           "branch_name": "장안",
@@ -482,26 +516,9 @@
             "2612": 6050000
           },
           "sales": 16489000,
-          "rank": 5,
+          "rank": 7,
           "prize": 0,
-          "gap_to_prev": 3706000
-        },
-        {
-          "name": "송림명",
-          "branch_no": 5,
-          "branch_name": "장안",
-          "title": "시니어",
-          "gross_sales": 16107900,
-          "walkin_sales": 0,
-          "monthly": {
-            "2610": 5181900,
-            "2611": 10266000,
-            "2612": 660000
-          },
-          "sales": 16107900,
-          "rank": 6,
-          "prize": 0,
-          "gap_to_prev": 381100
+          "gap_to_prev": 278900
         },
         {
           "name": "진정경",
@@ -516,9 +533,9 @@
             "2612": 1410000
           },
           "sales": 16076800,
-          "rank": 7,
+          "rank": 8,
           "prize": 0,
-          "gap_to_prev": 31100
+          "gap_to_prev": 412200
         },
         {
           "name": "이기현",
@@ -533,43 +550,26 @@
             "2612": 4961000
           },
           "sales": 15569000,
-          "rank": 8,
-          "prize": 0,
-          "gap_to_prev": 507800
-        },
-        {
-          "name": "안도모",
-          "branch_no": 1,
-          "branch_name": "역삼",
-          "title": "팀원",
-          "gross_sales": 14672775,
-          "walkin_sales": 0,
-          "monthly": {
-            "2610": 5040000,
-            "2611": 8098775,
-            "2612": 1534000
-          },
-          "sales": 14672775,
           "rank": 9,
           "prize": 0,
-          "gap_to_prev": 896225
+          "gap_to_prev": 507800
         },
         {
           "name": "김영인",
           "branch_no": 2,
           "branch_name": "선정릉",
           "title": "시니어",
-          "gross_sales": 14381000,
+          "gross_sales": 15041000,
           "walkin_sales": 0,
           "monthly": {
             "2610": 5140000,
             "2611": 9241000,
-            "2612": 0
+            "2612": 660000
           },
-          "sales": 14381000,
+          "sales": 15041000,
           "rank": 10,
           "prize": 0,
-          "gap_to_prev": 291775
+          "gap_to_prev": 528000
         },
         {
           "name": "이윤석",
@@ -586,7 +586,7 @@
           "sales": 13987900,
           "rank": 11,
           "prize": 0,
-          "gap_to_prev": 393100
+          "gap_to_prev": 1053100
         },
         {
           "name": "김민준",
@@ -823,6 +823,21 @@
           "gap_to_prev": 1542000
         },
         {
+          "name": "이동욱",
+          "branch_no": 2,
+          "branch_name": "선정릉",
+          "title": "팀원",
+          "gross_sales": 1365000,
+          "walkin_sales": 0,
+          "monthly": {
+            "2612": 1365000
+          },
+          "sales": 1365000,
+          "rank": 26,
+          "prize": 0,
+          "gap_to_prev": 395000
+        },
+        {
           "name": "주상규",
           "branch_no": 3,
           "branch_name": "대치",
@@ -834,24 +849,9 @@
             "2612": 0
           },
           "sales": 1270000,
-          "rank": 26,
-          "prize": 0,
-          "gap_to_prev": 490000
-        },
-        {
-          "name": "이동욱",
-          "branch_no": 2,
-          "branch_name": "선정릉",
-          "title": "팀원",
-          "gross_sales": 1165000,
-          "walkin_sales": 0,
-          "monthly": {
-            "2612": 1165000
-          },
-          "sales": 1165000,
           "rank": 27,
           "prize": 0,
-          "gap_to_prev": 105000
+          "gap_to_prev": 95000
         },
         {
           "name": "한채아",
@@ -867,7 +867,7 @@
           "sales": 0,
           "rank": 28,
           "prize": 0,
-          "gap_to_prev": 1165000
+          "gap_to_prev": 1270000
         }
       ]
     },
@@ -882,8 +882,8 @@
           "branch_no": 3,
           "branch_name": "대치",
           "title": "팀장",
-          "gross_sales": 28920000,
-          "walkin_sales": 0,
+          "gross_sales": 29360000,
+          "walkin_sales": 440000,
           "monthly": {
             "2610": 3600000,
             "2611": 12320000,
@@ -893,6 +893,23 @@
           "rank": 1,
           "prize": 500000,
           "gap_to_prev": 0
+        },
+        {
+          "name": "변재용",
+          "branch_no": 2,
+          "branch_name": "선정릉",
+          "title": "매니저",
+          "gross_sales": 34431000,
+          "walkin_sales": 5960000,
+          "monthly": {
+            "2610": 9446000,
+            "2611": 9290000,
+            "2612": 9735000
+          },
+          "sales": 28471000,
+          "rank": 2,
+          "prize": 0,
+          "gap_to_prev": 449000
         },
         {
           "name": "이초은",
@@ -907,43 +924,26 @@
             "2612": 4673000
           },
           "sales": 26429300,
-          "rank": 2,
+          "rank": 3,
           "prize": 0,
-          "gap_to_prev": 2490700
+          "gap_to_prev": 2041700
         },
         {
           "name": "이상훈",
           "branch_no": 3,
           "branch_name": "대치",
           "title": "매니저",
-          "gross_sales": 27704800,
-          "walkin_sales": 1575000,
+          "gross_sales": 28144800,
+          "walkin_sales": 2015000,
           "monthly": {
             "2610": 10302900,
             "2611": 10450000,
             "2612": 5376900
           },
           "sales": 26129800,
-          "rank": 3,
-          "prize": 0,
-          "gap_to_prev": 299500
-        },
-        {
-          "name": "변재용",
-          "branch_no": 2,
-          "branch_name": "선정릉",
-          "title": "매니저",
-          "gross_sales": 31777000,
-          "walkin_sales": 5960000,
-          "monthly": {
-            "2610": 9446000,
-            "2611": 9290000,
-            "2612": 7081000
-          },
-          "sales": 25817000,
           "rank": 4,
           "prize": 0,
-          "gap_to_prev": 312800
+          "gap_to_prev": 299500
         },
         {
           "name": "장광희",
@@ -960,7 +960,7 @@
           "sales": 19226940,
           "rank": 5,
           "prize": 0,
-          "gap_to_prev": 6590060
+          "gap_to_prev": 6902860
         },
         {
           "name": "황하늘",
