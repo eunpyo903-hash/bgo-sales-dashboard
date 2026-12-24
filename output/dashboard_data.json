@@ -1,24 +1,24 @@
 {
   "period": "2026-12",
   "reference_date": "2026-12-23",
-  "generated_at": "2026-12-24 13:09",
+  "generated_at": "2026-12-24 13:13",
   "company": {
     "target_total": 456000000,
-    "actual_total": 277455020,
-    "rate_total": 60.8,
-    "target_fc": 178000000.0,
-    "actual_fc": 105337420,
+    "actual_total": 277541920,
+    "rate_total": 60.9,
+    "target_fc": 178000000,
+    "actual_fc": 105424320,
     "rate_fc": 59.2,
-    "target_pt": 278000000.0,
+    "target_pt": 278000000,
     "actual_pt": 172117600,
     "rate_pt": 61.9,
-    "fc_new_count": 121,
-    "fc_new_sales": 28768900,
+    "fc_new_count": 122,
+    "fc_new_sales": 28855800,
     "fc_renew_count": 180,
     "fc_renew_sales": 68877900,
     "pt_new_count": 58,
     "pt_new_sales": 41099900,
-    "pt_renew_count": 80,
+    "pt_renew_count": 78,
     "pt_renew_sales": 132761700
   },
   "branches": [
@@ -67,22 +67,22 @@
     {
       "branch_no": 3,
       "branch_name": "대치",
-      "target_fc": 43000000.0,
-      "target_pt": 70000000.0,
+      "target_fc": 43000000,
+      "target_pt": 70000000,
       "target_total": 113000000,
-      "actual_fc": 15047300,
+      "actual_fc": 15134200,
       "actual_pt": 48887900,
-      "actual_total": 63935200,
-      "rate_fc": 35.0,
+      "actual_total": 64022100,
+      "rate_fc": 35.2,
       "rate_pt": 69.8,
-      "rate_total": 56.6,
-      "fc_new_count": 28,
-      "fc_new_sales": 6012400,
+      "rate_total": 56.7,
+      "fc_new_count": 29,
+      "fc_new_sales": 6099300,
       "fc_renew_count": 27,
       "fc_renew_sales": 7590900,
       "pt_new_count": 16,
       "pt_new_sales": 12772900,
-      "pt_renew_count": 20,
+      "pt_renew_count": 18,
       "pt_renew_sales": 36115000
     },
     {
@@ -158,10 +158,10 @@
       "branch_no": 3,
       "branch_name": "대치",
       "target_total": 113000000,
-      "actual_total": 63935200,
-      "rate_total": 56.6,
-      "actual_fc": 15047300,
-      "rate_fc": 35.0,
+      "actual_total": 64022100,
+      "rate_total": 56.7,
+      "actual_fc": 15134200,
+      "rate_fc": 35.2,
       "actual_pt": 48887900,
       "rate_pt": 69.8
     },
@@ -392,7 +392,7 @@
       "2026-12"
     ],
     "walkin_rule": "상세 거래 내역 비고/기타 칸에 '워크인' 표기된 PT 매출 제외",
-    "walkin_total": 14415900,
+    "walkin_total": 16702800,
     "staff": {
       "label": "PT · PT시니어",
       "prizes": [
@@ -900,16 +900,16 @@
           "branch_name": "대치",
           "title": "팀장",
           "gross_sales": 29360000,
-          "walkin_sales": 440000,
+          "walkin_sales": 1760000,
           "monthly": {
             "2610": 3600000,
             "2611": 12320000,
-            "2612": 13000000
+            "2612": 11680000
           },
-          "sales": 28920000,
+          "sales": 27600000,
           "rank": 2,
           "prize": 0,
-          "gap_to_prev": 2521000
+          "gap_to_prev": 3841000
         },
         {
           "name": "이초은",
@@ -926,7 +926,7 @@
           "sales": 26949300,
           "rank": 3,
           "prize": 0,
-          "gap_to_prev": 1970700
+          "gap_to_prev": 650700
         },
         {
           "name": "이상훈",
@@ -934,16 +934,16 @@
           "branch_name": "대치",
           "title": "매니저",
           "gross_sales": 28144800,
-          "walkin_sales": 2015000,
+          "walkin_sales": 2981900,
           "monthly": {
             "2610": 10302900,
             "2611": 10450000,
-            "2612": 5376900
+            "2612": 4410000
           },
-          "sales": 26129800,
+          "sales": 25162900,
           "rank": 4,
           "prize": 0,
-          "gap_to_prev": 819500
+          "gap_to_prev": 1786400
         },
         {
           "name": "장광희",
@@ -960,7 +960,7 @@
           "sales": 19226940,
           "rank": 5,
           "prize": 0,
-          "gap_to_prev": 6902860
+          "gap_to_prev": 5935960
         },
         {
           "name": "황하늘",
